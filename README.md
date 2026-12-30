@@ -122,3 +122,4 @@ If this project helped you, feel free to send a chai/treat via UPI:
 - **UPI ID:** `notumang@fam`
 - **Quick UPI Link:** `upi://pay?pa=notumang@fam&pn=Umang&cu=INR`
 - **UPI**
+- **UPI ID:** `notumang@fam
